@@ -1,0 +1,203 @@
+/* Letter page, no default margins; we manage spacing with padding and fixed header/footer heights */
+@page {
+    size: letter;
+    margin: 0;
+}
+
+.report-body {
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    color: #1f2937;
+    padding: 20mm; /* base margins on all sides */
+}
+
+.report-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 25mm; /* lowered to give more room to first page content */
+    border-bottom: 0;
+    background: linear-gradient(90deg, #2563eb 0%, #1e3a8a 100%);
+    color: #ffffff;
+}
+
+/* Space for fixed header/footer so body content doesn't overlap; use mm to avoid calc() issues */
+body.report-body {
+    padding-top: 45mm;  /* 20mm base + 25mm header */
+    padding-bottom: 40mm; /* 20mm base + ~20mm footer */
+}
+
+.report-topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: transparent;
+    color: #ffffff;
+    padding: 1rem 2rem 0.5rem 2rem;
+}
+
+.report-brand {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.report-generated { text-align: right; font-size: 0.95rem; opacity: 0.95; }
+
+.report-title {
+    margin: 0;
+    font-size: 2rem;
+}
+
+.report-date {
+    margin: 0;
+    font-size: 1rem;
+}
+
+.meeting-details {
+    padding: 0.25rem 2rem 1rem 2rem;
+    text-align: center;
+    background: transparent;
+    color: #ffffff;
+}
+
+.meeting-name {
+    margin: 0;
+    font-weight: 700;
+    font-size: 1.4rem;
+}
+.meeting-subtitle { margin: 0.15rem 0 0 0; font-size: 1rem; opacity: 0.95; }
+
+.participants {
+    margin: 0;
+    font-size: 1rem;
+    color: #e5e7eb;
+}
+
+.org-logo {
+    height: 40px;
+}
+
+.report-section {
+    margin-bottom: 2rem;
+}
+
+.report-content {
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+.summary-section {
+    border: 1px solid #d1d5db;
+    padding: 1rem;
+    margin-bottom: 2rem;
+    background-color: #f9fafb;
+}
+
+.transcription-section {
+    border: 1px solid #d1d5db;
+    padding: 1rem;
+    margin-bottom: 2rem;
+    background-color: #e0f2fe;
+}
+
+.transcription-table {
+    width: 100%;
+}
+
+.transcription-segment {
+    display: flex;
+    margin-bottom: 0.5rem;
+}
+
+.transcription-speaker {
+    width: 25%;
+    font-weight: 600;
+    background-color: #bfdbfe;
+    border: 1px solid #60a5fa;
+    padding: 0.25rem 0.5rem;
+}
+
+.transcription-text {
+    flex: 1;
+    background-color: #ffffff;
+    border: 1px solid #60a5fa;
+    border-left: none;
+    padding: 0.25rem 0.5rem;
+}
+
+.key-points-section {
+    border: 1px solid #d1d5db;
+    padding: 1rem;
+    margin-bottom: 2rem;
+    background-color: #f0fdf4;
+}
+
+.observations-section {
+    border: 1px solid #d1d5db;
+    padding: 1rem;
+    margin-bottom: 2rem;
+    background-color: #fef3c7;
+}
+
+.tasks-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.875rem;
+}
+
+.tasks-table th,
+.tasks-table td {
+    border: 1px solid #d1d5db;
+    padding: 0.5rem;
+}
+
+.tasks-table th {
+    background-color: #1e3a8a; /* sólido para compatibilidad */
+    color: #ffffff; /* texto claro */
+    text-align: left;
+}
+
+.tasks-table td.text-center {
+    text-align: center;
+}
+
+.tasks-table tbody tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+.tasks-table tbody tr:nth-child(even) {
+    background-color: #f9fafb;
+}
+
+/* Asegurar que el texto de las celdas sea oscuro para buen contraste */
+.tasks-table td { color: #111827; }
+
+.tasks-table th:nth-child(1),
+.tasks-table td:nth-child(1) { width: 10%; }
+.tasks-table th:nth-child(2),
+.tasks-table td:nth-child(2) { width: 40%; }
+.tasks-table th:nth-child(3),
+.tasks-table td:nth-child(3) { width: 20%; }
+.tasks-table th:nth-child(4),
+.tasks-table td:nth-child(4) { width: 15%; }
+.tasks-table th:nth-child(5),
+.tasks-table td:nth-child(5) { width: 15%; }
+
+.report-footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 20mm; /* predictable footer height */
+    text-align: center;
+    font-size: 0.8rem;
+    background-color: #1e3a8a;
+    color: #ffffff;
+    padding: 0.5rem 1rem;
+}
+
+/* Allow sections to naturally flow across pages; avoid forced breaks */
+.report-section { page-break-inside: auto; }
+.summary-section, .transcription-section, .key-points-section, .observations-section { page-break-before: auto; }

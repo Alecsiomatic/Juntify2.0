@@ -1,0 +1,198 @@
+{
+  "annual": [
+    {
+      "id": "freemium",
+      "name": "Freemium",
+      "price": "$0",
+      "period": "por mes",
+      "description": "Ideal para uso personal y equipos pequeños que buscan optimizar sus reuniones básicas.",
+      "features": [
+        "Hasta 5 reuniones al mes",
+        "Transcripción básica",
+        "Resúmenes automáticos de 30 minutos",
+        "Exportar como texto",
+        "Soporte por email"
+      ]
+    },
+    {
+      "id": "basic",
+      "name": "Plan Basic",
+      "price": "$449",
+      "period": "por mes (facturación anual)",
+      "description": "Ahorra 18% con facturación anual del Plan Basic y mantén tus reuniones esenciales bajo control.",
+      "features": [
+        "Hasta 15 reuniones al mes",
+        "Duración máxima de 1 hora por reunión",
+        "10 consultas al asistente y análisis de hasta 5 documentos por día",
+        "Subida de audio de hasta 60 MB",
+        "Transcripciones disponibles durante 15 días",
+        "Exportar documentos",
+        "Compartir reuniones",
+        "Acceso a 3 contenedores para almacenar reuniones"
+      ],
+      "popular": true
+    },
+    {
+      "id": "business",
+      "name": "Plan Business",
+      "price": "$999",
+      "period": "por mes (facturación anual)",
+      "description": "Plan mensual",
+      "features": [
+        "Hasta 30 reuniones al mes",
+        "Duración máxima de 2 horas por reunión",
+        "Subida de audio de hasta 100 MB",
+        "Transcripciones y audios almacenados en Google Drive con transcripción encriptada",
+        "25 consultas al asistente y análisis de hasta 10 documentos por día",
+        "Acceso a herramienta de tareas",
+        "Exportar documentos",
+        "Compartir reuniones",
+        "Acceso a 10 contenedores con máximo de 10 reuniones por contenedor",
+        "Acceso al modo posponer reunión"
+      ]
+    },
+    {
+      "id": "enterprise",
+      "name": "Empresas",
+      "price": "$2,499",
+      "period": "por mes (facturación anual)",
+      "description": "La máxima personalización para grandes corporaciones con necesidades globales.",
+      "features": [
+        "Pago mensual (para organizaciones)",
+        "Hasta 40 reuniones al mes (10 más que el Business)",
+        "Duración máxima de 2 horas por reunión",
+        "Subida de audio de hasta el máximo permitido",
+        "Transcripciones y audios almacenados en Drive organizacional con transcripciones encriptadas",
+        "40 consultas al asistente y análisis de hasta 20 documentos por día",
+        "Acceso completo a la herramienta de tareas",
+        "Permite posponer reuniones",
+        "Exportar documentos",
+        "Compartir reuniones",
+        "Acceso a 10 contenedores personales con máximo de 15 reuniones por contenedor",
+        "Contenedores organizacionales ilimitados (máximo 10 reuniones por contenedor)",
+        "Conexión de una cuenta Drive para la organización",
+        "Creación de organización en Juntify",
+        "Permite crear grupos dentro de la organización para organizar reuniones"
+      ]
+    }
+  ],
+  "monthly": [
+    {
+      "id": "freemium",
+      "name": "Freemium",
+      "price": "$0",
+      "period": "por mes",
+      "description": "Mantén tus notas básicas y pruébalo sin compromiso.",
+      "features": [
+        "Hasta 5 reuniones al mes",
+        "Transcripción básica",
+        "Resúmenes automáticos de 30 minutos",
+        "Exportar como texto",
+        "Soporte por email"
+      ]
+    },
+    {
+      "id": "basic",
+      "name": "Plan Basic",
+      "price": "$549",
+      "period": "Pago mensual",
+      "description": "Pago mensual con límites claros: ideal para quienes necesitan compartir y exportar reuniones esenciales.",
+      "features": [
+        "Hasta 15 reuniones al mes",
+        "Duración máxima de 1 hora por reunión",
+        "10 consultas al asistente y análisis de hasta 5 documentos por día",
+        "Subida de audio de hasta 60 MB",
+        "Transcripciones disponibles durante 15 días",
+        "Exportar documentos",
+        "Compartir reuniones",
+        "Acceso a 3 contenedores para almacenar reuniones"
+      ],
+      "popular": true
+    },
+    {
+      "id": "business",
+      "name": "Plan Business",
+      "price": "$999",
+      "period": "por mes",
+      "description": "Plan mensual",
+      "features": [
+        "Hasta 30 reuniones al mes",
+        "Duración máxima de 2 horas por reunión",
+        "Subida de audio de hasta 100 MB",
+        "Transcripciones y audios almacenados en Google Drive con transcripción encriptada",
+        "25 consultas al asistente y análisis de hasta 10 documentos por día",
+        "Acceso a herramienta de tareas",
+        "Exportar documentos",
+        "Compartir reuniones",
+        "Acceso a 10 contenedores con máximo de 10 reuniones por contenedor",
+        "Acceso al modo posponer reunión"
+      ]
+    },
+    {
+      "id": "enterprise",
+      "name": "Empresas",
+      "price": "$3,099",
+      "period": "por mes",
+      "description": "Control total, seguridad avanzada y soporte dedicado bajo demanda.",
+      "features": [
+        "Pago mensual (para organizaciones)",
+        "Hasta 40 reuniones al mes (10 más que el Business)",
+        "Duración máxima de 2 horas por reunión",
+        "Subida de audio de hasta el máximo permitido",
+        "Transcripciones y audios almacenados en Drive organizacional con transcripciones encriptadas",
+        "40 consultas al asistente y análisis de hasta 20 documentos por día",
+        "Acceso completo a la herramienta de tareas",
+        "Permite posponer reuniones",
+        "Exportar documentos",
+        "Compartir reuniones",
+        "Acceso a 10 contenedores personales con máximo de 15 reuniones por contenedor",
+        "Contenedores organizacionales ilimitados (máximo 10 reuniones por contenedor)",
+        "Conexión de una cuenta Drive para la organización",
+        "Creación de organización en Juntify",
+        "Permite crear grupos dentro de la organización para organizar reuniones"
+      ]
+    }
+  ],
+  "addons": [
+    {
+      "id": "starter-pack",
+      "name": "Paquete Inicial",
+      "price": "$99",
+      "period": "por paquete",
+      "description": "Amplía tu plan con reuniones puntuales para épocas de mayor demanda.",
+      "features": [
+        "5 reuniones adicionales",
+        "Validez de 90 días",
+        "Transcripción avanzada incluida",
+        "Compatible con cualquier plan de pago"
+      ]
+    },
+    {
+      "id": "growth-pack",
+      "name": "Paquete Crecimiento",
+      "price": "$249",
+      "period": "por paquete",
+      "description": "Ideal para equipos en expansión que necesitan más capacidad cada mes.",
+      "features": [
+        "15 reuniones adicionales",
+        "Validez de 180 días",
+        "Resúmenes inteligentes y analítica avanzada",
+        "Incluye soporte prioritario"
+      ],
+      "popular": true
+    },
+    {
+      "id": "scale-pack",
+      "name": "Paquete Escala",
+      "price": "$449",
+      "period": "por paquete",
+      "description": "Para organizaciones que gestionan proyectos simultáneos de gran tamaño.",
+      "features": [
+        "30 reuniones adicionales",
+        "Validez de 365 días",
+        "Incluye dashboards ejecutivos",
+        "Precio preferencial por volumen"
+      ]
+    }
+  ]
+}

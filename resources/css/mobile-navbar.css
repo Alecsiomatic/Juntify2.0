@@ -1,0 +1,231 @@
+/* resources/css/mobile-navbar.css */
+
+/* ===== MODERN MOBILE NAVBAR - SLIM DESIGN ===== */
+
+.mobile-navbar {
+    /* Posicionamiento fijo abajo */
+    position: fixed;
+    bottom: 12px;
+    left: 12px;
+    right: 12px;
+    z-index: 1000;
+
+    /* Dimensiones más delgadas y estéticas */
+    height: 60px; /* Altura estándar más delgada */
+    padding: 0 16px;
+    padding-bottom: env(safe-area-inset-bottom); /* Respetar barra de iPhone */
+
+    /* Estética de Cristal (Glassmorphism) */
+    background: rgba(15, 23, 42, 0.85); /* Slate-900 con transparencia */
+    backdrop-filter: blur(20px); /* Desenfoque fuerte estilo iOS */
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1); /* Borde sutil */
+    border-radius: 24px; /* Bordes redondeados flotantes */
+    box-shadow: 
+        0 8px 32px rgba(0, 0, 0, 0.3),
+        0 4px 16px rgba(59, 130, 246, 0.15);
+
+    /* Distribución Flex (Mejor que Grid para esto) */
+    display: none; /* Oculto en desktop por defecto */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+/* Ítems de Navegación */
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    flex: 1; /* Ocupan espacio igual */
+    color: #94a3b8; /* slate-400 */
+    text-decoration: none;
+    position: relative;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    padding-top: 4px; /* Pequeño ajuste visual */
+}
+
+/* Estado Activo e Hover */
+.nav-item.active {
+    color: #3b82f6; /* Tu color blue-500 */
+}
+
+.nav-item:active {
+    transform: scale(0.95);
+}
+
+/* Indicador superior para el ítem activo (Estilo Android/Modern Web) */
+.nav-item.active::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    width: 24px;
+    height: 3px;
+    background: #3b82f6;
+    border-radius: 0 0 4px 4px;
+    box-shadow: 0 2px 8px rgba(59, 130, 246, 0.6);
+}
+
+/* Iconos */
+.nav-icon-container {
+    margin-bottom: 2px;
+}
+
+.nav-icon {
+    width: 24px;
+    height: 24px;
+    stroke-width: 1.8; /* Un poco más fino para elegancia */
+    transition: all 0.2s ease;
+}
+
+.nav-item.active .nav-icon {
+    stroke-width: 2.2;
+    transform: translateY(-1px);
+}
+
+/* Etiquetas de texto (Labels) */
+.nav-label {
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+}
+
+.nav-item.active .nav-label {
+    font-weight: 600;
+}
+
+/* ===== BOTÓN CENTRAL FLOTANTE (Optimizado) ===== */
+.nav-center {
+    position: relative;
+    top: -16px; /* Flota ligeramente hacia arriba */
+    flex: 0 0 auto; /* No se estira como los otros */
+    width: 56px; /* Ancho fijo */
+}
+
+.center-button {
+    width: 48px;
+    height: 48px;
+    background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 16px rgba(59, 130, 246, 0.4);
+    transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+    border: 3px solid rgba(15, 23, 42, 1); /* Borde del color del fondo para "recorte" */
+}
+
+.nav-center:active .center-button {
+    transform: scale(0.9);
+}
+
+.center-icon {
+    width: 22px;
+    height: 22px;
+    color: white;
+    stroke-width: 2.5;
+}
+
+/* Estado deshabilitado del botón central */
+.nav-center.disabled {
+    opacity: 0.7;
+    pointer-events: none;
+}
+.center-button.disabled {
+    background: #475569; /* slate-600 */
+    box-shadow: none;
+}
+
+/* ===== MENÚ DROPDOWN ===== */
+.mobile-dropdown {
+    position: fixed;
+    bottom: 75px; /* Justo encima de la navbar */
+    right: 16px;
+    width: 220px;
+    background: rgba(30, 41, 59, 0.95); /* slate-800 */
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 8px;
+    z-index: 1001;
+    
+    /* Animación de entrada */
+    transform-origin: bottom right;
+    transform: scale(0.9) translateY(20px);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+}
+
+.mobile-dropdown.show {
+    transform: scale(1) translateY(0);
+    opacity: 1;
+    visibility: visible;
+}
+
+.dropdown-content {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.dropdown-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    color: #cbd5e1; /* slate-300 */
+    text-decoration: none;
+    font-size: 14px;
+    border-radius: 10px;
+    transition: background 0.2s;
+}
+
+.dropdown-item:active {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.dropdown-icon {
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.dropdown-icon svg {
+    width: 18px;
+    height: 18px;
+    stroke-width: 2;
+}
+
+/* Overlay de fondo oscuro */
+.mobile-dropdown-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    z-index: 999;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s;
+    backdrop-filter: blur(2px);
+}
+
+.mobile-dropdown-overlay.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* ===== MEDIA QUERIES ===== */
+@media screen and (min-width: 769px) {
+    .mobile-navbar, .mobile-dropdown, .mobile-dropdown-overlay {
+        display: none !important;
+    }
+}

@@ -1,0 +1,132 @@
+/* Estilos para la vista principal de tareas */
+
+.task-card {
+    background: rgba(30, 41, 59, 0.6);
+    border: 1px solid rgba(100, 116, 139, 0.2);
+    border-radius: 12px;
+    padding: 1.5rem;
+    transition: all 0.3s ease;
+}
+
+.task-card:hover {
+    background: rgba(30, 41, 59, 0.8);
+    border-color: rgba(100, 116, 139, 0.4);
+}
+
+.priority-alta {
+    border-left: 4px solid #ef4444;
+}
+
+.priority-media {
+    border-left: 4px solid #f59e0b;
+}
+
+.priority-baja {
+    border-left: 4px solid #10b981;
+}
+
+.task-completed {
+    opacity: 0.6;
+}
+
+.task-overdue {
+    border-left-color: #ef4444;
+    background: rgba(239, 68, 68, 0.1);
+}
+
+.kanban-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.kanban-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px -15px rgba(15, 23, 42, 0.8);
+}
+
+.kanban-card-pending {
+    border-color: rgba(250, 204, 21, 0.6) !important;
+}
+
+.kanban-card-inprogress {
+    border-color: rgba(249, 115, 22, 0.65) !important;
+}
+
+.kanban-card-completed {
+    border-color: rgba(59, 130, 246, 0.65) !important;
+}
+
+.kanban-card-approved {
+    border-color: rgba(16, 185, 129, 0.8) !important;
+    box-shadow: 0 0 0 1px rgba(16, 185, 129, 0.25);
+}
+
+.kanban-card-overdue {
+    border-color: rgba(239, 68, 68, 0.9) !important;
+    animation: overduePulse 1s ease-in-out infinite alternate;
+}
+
+@keyframes overduePulse {
+    from {
+        box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.35);
+    }
+    to {
+        box-shadow: 0 0 12px 4px rgba(239, 68, 68, 0.1);
+    }
+}
+
+/* ===== RESPONSIVE TABS ===== */
+@media (max-width: 768px) {
+    /* Hacer las pestañas responsivas */
+    .info-card nav ul {
+        flex-wrap: wrap !important;
+        gap: 0.5rem !important;
+        justify-content: center !important;
+    }
+
+    .info-card nav ul li {
+        flex: 1 1 auto !important;
+        min-width: fit-content !important;
+    }
+
+    .info-card nav ul li button {
+        padding: 0.5rem 0.75rem !important;
+        font-size: 0.875rem !important;
+        white-space: nowrap !important;
+        width: 100% !important;
+        text-align: center !important;
+    }
+
+    /* Ajustar el contenedor principal */
+    .info-card {
+        padding: 1rem !important;
+        margin: 0.5rem !important;
+    }
+
+    .info-card nav {
+        margin-bottom: 1rem !important;
+    }
+}
+
+@media (max-width: 480px) {
+    /* Para pantallas muy pequeñas, hacer pestañas en columna */
+    .info-card nav ul {
+        flex-direction: column !important;
+        gap: 0.5rem !important;
+    }
+
+    .info-card nav ul li {
+        width: 100% !important;
+    }
+
+    .info-card nav ul li button {
+        padding: 0.75rem 1rem !important;
+        font-size: 0.875rem !important;
+        width: 100% !important;
+    }
+}
+
+@media (min-width: 1024px) {
+    #tasks-layout.kanban-active #tasks-main-column {
+        grid-column: span 3 / span 3;
+    }
+}
